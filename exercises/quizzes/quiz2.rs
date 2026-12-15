@@ -24,10 +24,15 @@ enum Command {
 }
 
 mod my_module {
-    use super::Command;
+    use std::{array, vec};
+
+use super::Command;
 
     // TODO: Complete the function as described above.
     // pub fn transformer(input: ???) -> ??? { ??? }
+    pub fn transformer(input: vec::Vec<T>) {
+        todo!()
+    }
 }
 
 fn main() {
